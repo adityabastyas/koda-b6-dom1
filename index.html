@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dom Konversi Suhu</title>
+  </head>
+  <body>
+    <h1>Konversi Suhu</h1>
+
+    <div id="content">Celcius = 35</div>
+
+    <p>Suhu Farenheit : <span class="farenheit"></span></p>
+    <p>Suhu Kelvin : <span class="kelvin"></span></p>
+    <p>Suhu Reamur : <span class="reamur"></span></p>
+
+    <script>
+      const farenheit = document.querySelector(".farenheit");
+      const kelvin = document.querySelector(".kelvin");
+      const reamur = document.querySelector(".reamur");
+
+      const c = 70;
+      let f = (c * 9) / 5 + 32;
+      let k = c + 273.15;
+      let r = (c * 4) / 5;
+
+      farenheit.textContent = f;
+      kelvin.textContent = k;
+      reamur.textContent = r;
+    </script>
+  </body>
+</html>
